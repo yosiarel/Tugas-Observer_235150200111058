@@ -12,7 +12,7 @@ public class WeatherStationUI extends JFrame {
     }
 
     private void initializeUI() {
-        setTitle("🌤️ Weather Station - Observer Pattern");
+        setTitle("🌤️ Weather Station");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new BorderLayout());
         
@@ -42,7 +42,7 @@ public class WeatherStationUI extends JFrame {
         titleLabel.setForeground(new Color(25, 25, 112));
         titleLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
         
-        JLabel subtitleLabel = new JLabel("Real-time Weather Monitoring with Observer Pattern");
+        JLabel subtitleLabel = new JLabel("Real-time Weather Monitoring");
         subtitleLabel.setFont(new Font("Segoe UI", Font.ITALIC, 14));
         subtitleLabel.setForeground(new Color(70, 70, 112));
         subtitleLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
